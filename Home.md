@@ -1,6 +1,6 @@
 # Systemmonitoring with Grafana, InfluxDB and Telegraf
 
-![](https://user-images.githubusercontent.com/51527551/78049661-98cd8980-737b-11ea-9459-103b51b34e01.PNG)
+![newdashboard](https://user-images.githubusercontent.com/51527551/78051488-0e3a5980-737e-11ea-9101-d7ee7b8ecac1.PNG)
 This is the endresult. We can see the total cpu usage, the usage per core, ram, processes (runnin and idle), total diskspace used, network usage and uptime. I also monitor our diskIO, but this isn't on the screenshot
 
 ## Prerequisits
