@@ -100,7 +100,10 @@ One problem I had when doing this dashboard was figuring out how to display my d
 Just do the same for writes, just change (bytes_read) to (bytes_write). Again, in the Visualization tab choose bytes/sec for the y-axis.
 Now one last thing, my disk space gauge. For the query just choose disk and and the right disk name in the `from` section and choose `field(used)`. Keep in mind this is also measured in bytes, so head over to the Visualization tab and configure it like this:
 ![](https://user-images.githubusercontent.com/51527551/78049664-99662000-737b-11ea-80a6-3781e3a0f2c5.PNG)
-</br>
+
+***
+
 The rest of my graphs are pretty easy to configure, so I wont cover this.
-</br>
-And there we are, a finished dashboard.
+
+***
+And there we are, a finished dashboard. Now you can add some eyecandy and stuff like this.
