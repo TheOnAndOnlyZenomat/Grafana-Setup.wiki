@@ -1,6 +1,6 @@
 # Systemmonitoring with Grafana, InfluxDB and Telegraf
 
-![dashboard.png](/dashboard.png)
+![](https://user-images.githubusercontent.com/51527551/78049661-98cd8980-737b-11ea-9459-103b51b34e01.PNG)
 This is the endresult. We can see the total cpu usage, the usage per core, ram, processes (runnin and idle), total diskspace used, network usage and uptime. I also monitor our diskIO, but this isn't on the screenshot
 
 ## Prerequisits
@@ -92,14 +92,14 @@ Then go to the bottom of the page and click on `Save & Test`. It should give you
 From there head over to sidepannel and choose Create Dashboard. New dashboard automatically start with a new Panel. There click on `Add Query`, choose you `InfluxDB` in the Dropdown next to `Query`.
 Say we want to proceed with our CPU monitoring:
 Do the configuration just like this. Of yourse you can play around with the values a bit.
-![cpudash.png](/cpudash.png)
-For the network I use our configured `net` plugin from telegraf. Here is my queryconfiguration:![networkquery.png](/networkquery.png)
+![](https://user-images.githubusercontent.com/51527551/78049657-9834f300-737b-11ea-8565-9921fed6a0af.PNG)
+For the network I use our configured `net` plugin from telegraf. Here is my queryconfiguration:![](https://user-images.githubusercontent.com/51527551/78049672-9b2fe380-737b-11ea-8971-064e62b29f4e.PNG)
 In the Visualization tab you have to choose bytes/sec on the y-axis, otherwise the proportions won't fit.
 One problem I had when doing this dashboard was figuring out how to display my diskio. Here is my solution:
-![diskioquery.png](/diskioquery.png)
+![](https://user-images.githubusercontent.com/51527551/78049670-99feb680-737b-11ea-97c3-85f38bf36e25.PNG)
 Just do the same for writes, just change (bytes_read) to (bytes_write). Again, in the Visualization tab choose bytes/sec for the y-axis.
 Now one last thing, my disk space gauge. For the query just choose disk and and the right disk name in the `from` section and choose `field(used)`. Keep in mind this is also measured in bytes, so head over to the Visualization tab and configure it like this:
-![diskdash.png](/diskdash.png)
+![](https://user-images.githubusercontent.com/51527551/78049664-99662000-737b-11ea-80a6-3781e3a0f2c5.PNG)
 </br>
 The rest of my graphs are pretty easy to configure, so I wont cover this.
 </br>
